@@ -1,0 +1,6 @@
+@SimpleCRUD_HostAddress = http://localhost:5100
+
+GET {{SimpleCRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
